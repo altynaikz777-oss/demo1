@@ -1,0 +1,111 @@
+body {
+  background-color: rgb(255, 255, 255);
+}
+.top {
+  width: 1400px;
+  height: 50px;
+  background-color: white;
+  display: flex;
+  font-size: 10px;
+  font-weight: 300;
+}
+.mal {
+  margin-left: 420px;
+}
+.reports {
+  width: 50px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: end;
+  margin-left: 700px;
+  margin-top: 10px;
+}
+#add,
+#add1 {
+  background-color: rgb(15, 15, 101);
+  color: white;
+  /* padding: 10px; */
+  width: 50px;
+  height: 30px;
+}
+#clear {
+  background-color: white;
+  color: #000;
+  margin-left: 10px;
+
+  /* padding: 10px; */
+  width: 50px;
+  height: 30px;
+}
+.upload input {
+  width: 400px;
+  height: 30px;
+  color: #000;
+}
+#add1,
+#clear {
+  margin-top: 20px;
+}
+#title {
+  margin-left: 10px;
+}
+.ortasy {
+  margin-top: 10px;
+  gap: 10px;
+  margin-left: 80px;
+}
+.smth {
+  font-size: 17px;
+  font-family: sans-serif;
+  position: absolute;
+  margin-top: 30px;
+  font-weight: 700;
+}
+.blogs {
+  width: 800px;
+  height: 30px;
+  background-color: rgb(188, 188, 251);
+  padding: 5px;
+  display: flex;
+  gap: 150px;
+  margin-top: 80px;
+}
+.blogs h1 {
+  font-size: 15px;
+  font-family: sans-serif;
+}
+.main {
+  display: flex;
+}
+.burger {
+  display: none;
+}
+.burger.hidden {
+  display: flex;
+  flex-direction: column;
+  width: 250px;
+  height: 600px;
+  background-color: #d2f0f4;
+  gap: 20px;
+}
+.burger button {
+  width: 200px;
+  height: 30px;
+  box-shadow: 2px 2px black;
+}
+.blog {
+  width: 800px;
+  height: 50px;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  gap: 80px;
+  margin-left: -700px;
+}
+.hamburger {
+  font-size: 30px;
+  margin-top: 5px;
+  margin-left: 15px;
+  cursor: pointer;
+}
